@@ -6,3 +6,4 @@ def get_user(db, user_id):
 
 def hash_pw(pw):
     return hashlib.md5(pw.encode()).hexdigest()
+timeout = 30
